@@ -15,7 +15,7 @@ Este proyecto corresponde a la asignatura **Estructura de Datos y Algoritmos**.
 - [Pseudocódigo](pseudocodigo)
 - [Análisis de Complejidad](analisis-de-complejidad)
 
-### Segundo Corte
+### Algoritmo Central Del Proyecto
 - [Algoritmo y Contexto](corte2-algoritmo-contexto)
 - [Clasificación y Comparación](corte2-clasificacion)
 - [Aplicación al Proyecto](corte2-aplicacion)
