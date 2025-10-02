@@ -1,4 +1,4 @@
-# Proyecto Primer Corte - Microeconomía Personal
+# Proyecto PocketPlan
 
 Este proyecto corresponde a la asignatura **Estructura de Datos y Algoritmos**.
 
@@ -8,12 +8,15 @@ Este proyecto corresponde a la asignatura **Estructura de Datos y Algoritmos**.
 - Muñoz Luis Alejandro (0000172154)
 
 **Profesor:** Cesar Augusto Vega Fernández  
-**Fecha:** 18 de Agosto de 2025  
-
 ---
-
 ## Contenido
 - [Nuestra Problemática](nuestra-problematica)
 - [Estructuras de Datos Utilizadas](estructuras-de-datos-utilizadas)
 - [Pseudocódigo](pseudocodigo)
 - [Análisis de Complejidad](analisis-de-complejidad)
+
+### Segundo Corte
+- [Algoritmo y Contexto](corte2-algoritmo-contexto)
+- [Clasificación y Comparación](corte2-clasificacion)
+- [Aplicación al Proyecto](corte2-aplicacion)
+- [Implementación en Python](corte2-implementacion)
